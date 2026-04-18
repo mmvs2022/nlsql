@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+*.local
+config.local.php
+config/*.local.php
+secrets.json
